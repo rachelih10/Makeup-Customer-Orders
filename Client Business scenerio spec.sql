@@ -59,3 +59,4 @@ Sephora, PressPowder, $20.00, $40.00, 70, 12/25/2025, Pending
 Sephora, LoosePowder, $22.00, $42.00, 70, 12/25/2025, Pending
 Sephora, LiquidBlush, $10.00, $30.00, 200, 12/25/2025, Pending
 Sephora, Contour/BronzerStick, $15.00, $35.00, 200, 12/25/2025, Pending
+*/
